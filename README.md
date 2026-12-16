@@ -2,6 +2,11 @@
 
 AI systems architect • autonomous intelligence • platform engineering
 
+[![Jahids.Jarvis live](https://img.shields.io/badge/Jahids.Jarvis-LIVE-22d3ee?style=for-the-badge)](https://mdjahid11978-design.github.io/jarvis-ultimate-system/)
+![Agents](https://img.shields.io/badge/Agents-6-050b14?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Skills-25-050b14?style=for-the-badge)
+![Tools](https://img.shields.io/badge/Tools-24-050b14?style=for-the-badge)
+
 **GitHub:** [mdjahid11978-design](https://github.com/mdjahid11978-design)  
 **Email:** [mdjahid11978@outlook.com](mailto:mdjahid11978@outlook.com)
 
@@ -32,8 +37,9 @@ My work focuses on:
 | [OpenClaw + Hermes](https://github.com/mdjahid11978-design/openclaw-hermes-free-minimax-m31-flash) | Run OpenClaw + Hermes Agent on free MiniMax M3.1 Flash |
 | [Jahids Skills](https://github.com/mdjahid11978-design/Jahids-skills) | Agent skills library |
 | [Clawberry Pi](https://github.com/mdjahid11978-design/clawberrypi) | Edge / Raspberry Pi agent experiments |
+| [jahids.ai](https://github.com/mdjahid11978-design/jahids.ai) | Showcase and platform site for the JAHIDS.AI autonomous intelligence ecosystem |
 
-Also in development: [**jahids.ai**](https://github.com/mdjahid11978-design/jahids.ai) and the **JAHIDS AI Platform** (private) — agents, assistants, and autonomous workers.
+Also in development: the **JAHIDS AI Platform** (private) — agents, assistants, and autonomous workers.
 
 ---
 
