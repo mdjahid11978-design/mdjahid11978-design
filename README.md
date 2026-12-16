@@ -11,7 +11,10 @@ AI systems architect • autonomous intelligence • platform engineering
 
 I build autonomous intelligence systems at the intersection of AI, orchestration, architecture, and execution.
 
+I'm building **JAHIDS.AI** as a unified autonomous intelligence operating system where agents, assistants, workers, bots, memory, tools, governance, planning, execution, and verification work together as one coherent platform rather than fragmented subsystems.
+
 My work focuses on:
+
 - autonomous agent systems and orchestration
 - multi-agent coordination and swarm intelligence
 - mission-driven workflow automation
@@ -19,7 +22,27 @@ My work focuses on:
 - AI-native product engineering
 - platform reliability and self-healing systems
 
-I'm building JAHIDS.AI as a unified autonomous intelligence operating system where agents, memory, tools, governance, planning, execution, and verification work together as one coherent platform rather than fragmented subsystems.
+---
+
+## Start Here
+
+| Project | What it is |
+| --- | --- |
+| [Jahids.Jarvis](https://github.com/mdjahid11978-design/jarvis-ultimate-system) | Personal AI operating layer — web dashboard, agent monitoring, analytics, voice control, and a 25-skill registry across agents, assistants, workers, and bots |
+| [jahids.ai](https://github.com/mdjahid11978-design/jahids.ai) | Showcase and platform site for the JAHIDS.AI ecosystem |
+| [OpenClaw + Hermes](https://github.com/mdjahid11978-design/openclaw-hermes-free-minimax-m31-flash) | Run OpenClaw + Hermes Agent on free MiniMax M3.1 Flash |
+| [JAHIDS AI Platform](https://github.com/mdjahid11978-design/jahids-ai-platform) | AI agents, assistants, and autonomous workers |
+| [Jahids Skills](https://github.com/mdjahid11978-design/Jahids-skills) | Agent skills library |
+| [Clawberry Pi](https://github.com/mdjahid11978-design/clawberrypi) | Edge / Raspberry Pi agent experiments |
+
+---
+
+## What I Build
+
+- **Agents** — orchestration, research, code, monitoring, memory, planning
+- **Assistants** — email, calendar, documents, tasks, meetings, contacts, notes
+- **Workers** — inbox triage, file organization, reports, design batches, follow-ups
+- **Bots** — voice, chat, reminders, notifications, GitHub and form bots
 
 ---
 
@@ -41,34 +64,6 @@ Python • TypeScript • JavaScript • SQL • Docker • PostgreSQL • Redis
 
 ---
 
-## Featured Projects
-
-### [AI JARVIS System](https://github.com/mdjahid11978-design/ai-jarvis-system-93b01524)
-Real-time AI system with monitoring, voice control, automation workflows, and autonomous execution.
-
-### [Agent Swarm](https://github.com/mdjahid11978-design/agent-swarm)
-Agent-to-agent coordination framework for multi-agent execution and autonomous work distribution.
-
-### [ClawTeam](https://github.com/mdjahid11978-design/ClawTeam)
-Swarm intelligence system focused on coordinated automation and mission execution.
-
-### [Agent Skills](https://github.com/mdjahid11978-design/agentskills)
-Specification and documentation for agent capability discovery and coordination.
-
-### [OpenClaw](https://github.com/mdjahid11978-design/openclaw-8540ee5f)
-Personal AI assistant platform built around agent-first architecture.
-
-### [FinRobot](https://github.com/mdjahid11978-design/FinRobot)
-Open-source AI agent platform for financial analysis and decision support.
-
-### [Relic](https://github.com/mdjahid11978-design/relic)
-Framework for transferring agent memory and personality across AI systems.
-
-### [Hermes Agent](https://github.com/mdjahid11978-design/hermes-agent)
-Personal agent system designed to adapt and grow with the user.
-
----
-
 ## What I Care About
 
 - unified systems over fragmented tools
@@ -76,18 +71,6 @@ Personal agent system designed to adapt and grow with the user.
 - evidence-driven execution
 - resilient infrastructure and self-healing workflows
 - architecture that scales without losing clarity
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdjahid11978-design&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdjahid11978-design&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
 
 ---
 
