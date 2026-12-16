@@ -28,7 +28,7 @@ My work focuses on:
 
 | Project | What it is |
 | --- | --- |
-| [Jahids.Jarvis](https://github.com/mdjahid11978-design/jarvis-ultimate-system) | Personal AI operating layer — web dashboard, agent monitoring, analytics, voice control, and a 25-skill registry across agents, assistants, workers, and bots |
+| [Jahids.Jarvis](https://github.com/mdjahid11978-design/jarvis-ultimate-system) ([live page](https://mdjahid11978-design.github.io/jarvis-ultimate-system/)) | Personal AI operating layer — web dashboard, agent monitoring, analytics, voice control, and a 25-skill registry across agents, assistants, workers, and bots |
 | [OpenClaw + Hermes](https://github.com/mdjahid11978-design/openclaw-hermes-free-minimax-m31-flash) | Run OpenClaw + Hermes Agent on free MiniMax M3.1 Flash |
 | [Jahids Skills](https://github.com/mdjahid11978-design/Jahids-skills) | Agent skills library |
 | [Clawberry Pi](https://github.com/mdjahid11978-design/clawberrypi) | Edge / Raspberry Pi agent experiments |
