@@ -33,7 +33,7 @@ My work focuses on:
 | [Jahids Skills](https://github.com/mdjahid11978-design/Jahids-skills) | Agent skills library |
 | [Clawberry Pi](https://github.com/mdjahid11978-design/clawberrypi) | Edge / Raspberry Pi agent experiments |
 
-Also in development (private): **jahids.ai** and the **JAHIDS AI Platform** — agents, assistants, and autonomous workers.
+Also in development: [**jahids.ai**](https://github.com/mdjahid11978-design/jahids.ai) and the **JAHIDS AI Platform** (private) — agents, assistants, and autonomous workers.
 
 ---
 
