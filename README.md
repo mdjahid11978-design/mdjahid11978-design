@@ -3,12 +3,12 @@
 AI systems architect • autonomous intelligence • platform engineering
 
 [![Jahids.Jarvis live](https://img.shields.io/badge/Jahids.Jarvis-LIVE-22d3ee?style=for-the-badge)](https://mdjahid11978-design.github.io/jarvis-ultimate-system/)
-![Agents](https://img.shields.io/badge/Agents-6-050b14?style=for-the-badge)
-![Skills](https://img.shields.io/badge/Skills-25-050b14?style=for-the-badge)
-![Tools](https://img.shields.io/badge/Tools-24-050b14?style=for-the-badge)
+![Agents](https://img.shields.io/badge/Agents-7-050b14?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Skills-27-050b14?style=for-the-badge)
+![Tools](https://img.shields.io/badge/Tools-28-050b14?style=for-the-badge)
 
 **GitHub:** [mdjahid11978-design](https://github.com/mdjahid11978-design)  
-**Email:** [mdjahid11978@outlook.com](mailto:mdjahid11978@outlook.com)
+**Email:** [jahid11978@outlook.com](mailto:jahid11978@outlook.com)
 
 ---
 
@@ -33,7 +33,7 @@ My work focuses on:
 
 | Project | What it is |
 | --- | --- |
-| [Jahids.Jarvis](https://github.com/mdjahid11978-design/jarvis-ultimate-system) ([live page](https://mdjahid11978-design.github.io/jarvis-ultimate-system/)) | Personal AI operating layer — web dashboard, agent monitoring, analytics, voice control, and a 25-skill registry across agents, assistants, workers, and bots |
+| [Jahids.Jarvis](https://github.com/mdjahid11978-design/jarvis-ultimate-system) ([live page](https://mdjahid11978-design.github.io/jarvis-ultimate-system/)) | Personal AI operating layer — web dashboard, agent monitoring, analytics, voice control, and a 27-skill registry across agents, assistants, workers, and bots |
 | [OpenClaw + Hermes](https://github.com/mdjahid11978-design/openclaw-hermes-free-minimax-m31-flash) | Run OpenClaw + Hermes Agent on free MiniMax M3.1 Flash |
 | [Jahids Skills](https://github.com/mdjahid11978-design/Jahids-skills) | Agent skills library |
 | [Clawberry Pi](https://github.com/mdjahid11978-design/clawberrypi) | Edge / Raspberry Pi agent experiments |
@@ -85,7 +85,7 @@ Python • TypeScript • JavaScript • SQL • Docker • PostgreSQL • Redis
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdjahid11978-design)
-[![Email](https://img.shields.io/badge/Email-mdjahid11978%40outlook.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:mdjahid11978@outlook.com)
+[![Email](https://img.shields.io/badge/Email-mdjahid11978%40outlook.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:jahid11978@outlook.com)
 
 </div>
 
