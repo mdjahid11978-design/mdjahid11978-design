@@ -92,3 +92,7 @@ Python • TypeScript • JavaScript • SQL • Docker • PostgreSQL • Redis
 ---
 
 > Building autonomous systems with clarity, structure, and execution.
+
+## Agents (20)
+Core, Research, Code, Monitor, Voice, Security, Memory + Muse Agent 1-13 (Creative Content Generation)
+Build by Jahid
