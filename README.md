@@ -8,7 +8,7 @@ AI systems architect • autonomous intelligence • platform engineering
 ![Tools](https://img.shields.io/badge/Tools-28-050b14?style=for-the-badge)
 
 **GitHub:** [mdjahid11978-design](https://github.com/mdjahid11978-design)  
-**Email:** [mdjahid11978@gmail.com](mailto:mdjahid11978@gmail.com) · [jahid11978@outlook.com](mailto:jahid11978@outlook.com)
+**Founder:** Jahid | jahid11978 | JAHIDS.AI | 20 agents
 
 ---
 
@@ -86,7 +86,7 @@ Python • TypeScript • JavaScript • SQL • Docker • PostgreSQL • Redis
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdjahid11978-design)
-[![Email](https://img.shields.io/badge/Email-jahid11978%40outlook.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:jahid11978@outlook.com)
+
 
 </div>
 
